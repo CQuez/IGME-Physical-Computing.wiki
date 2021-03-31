@@ -1,8 +1,8 @@
 ## Teammates
 1) Chayanne Quezada
-2) Victoria Olivieri
-3) Michael Orgunwale
-4) Sijal Jaradat
+2) [Victoria Olivieri](https://github.com/vickyrose456/myIGME-470/wiki/10-2-Challenge)
+3) [Michael Orgunwale](https://rubberduckkie.tumblr.com/post/647208493797015552/can-thrasher)
+4) [Sijal Jaradat](https://github.com/sj3603/IGME-470/wiki/10-2-Game-Challenge:-Can-Thrashers)
 
 ## The Goal
 
